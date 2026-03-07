@@ -1,0 +1,3 @@
+../Core/Tasks/Src/movement_control_task.c:34:6:movement_control_task	32	static
+../Core/Tasks/Src/movement_control_task.c:85:6:chassis_MCU_send_CAN	4	static
+../Core/Tasks/Src/movement_control_task.c:98:6:chassis_motion_control	128	static

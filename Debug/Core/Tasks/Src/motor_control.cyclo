@@ -1,0 +1,6 @@
+../Core/Tasks/Src/motor_control.c:24:6:yangle_pid	8
+../Core/Tasks/Src/motor_control.c:79:6:angle_pid	2
+../Core/Tasks/Src/motor_control.c:118:6:speed_pid	1
+../Core/Tasks/Src/motor_control.c:142:6:kill_can	1
+../Core/Tasks/Src/motor_control.c:152:6:float_minmax	3
+../Core/Tasks/Src/motor_control.c:164:6:reset_pid	1

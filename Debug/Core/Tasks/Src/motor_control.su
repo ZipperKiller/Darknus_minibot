@@ -1,0 +1,6 @@
+../Core/Tasks/Src/motor_control.c:24:6:yangle_pid	64	static
+../Core/Tasks/Src/motor_control.c:79:6:angle_pid	64	static
+../Core/Tasks/Src/motor_control.c:118:6:speed_pid	72	static
+../Core/Tasks/Src/motor_control.c:142:6:kill_can	4	static
+../Core/Tasks/Src/motor_control.c:152:6:float_minmax	24	static
+../Core/Tasks/Src/motor_control.c:164:6:reset_pid	16	static

@@ -1,0 +1,7 @@
+../Core/Tasks/Src/can_msg_processor.c:31:6:map_lk_motor	3
+../Core/Tasks/Src/can_msg_processor.c:38:6:map_dji_motor	2
+../Core/Tasks/Src/can_msg_processor.c:49:6:can_ISR	15
+../Core/Tasks/Src/can_msg_processor.c:130:6:convert_raw_can_data	16
+../Core/Tasks/Src/can_msg_processor.c:251:6:process_chassis_can_msg	1
+../Core/Tasks/Src/can_msg_processor.c:258:6:angle_offset	3
+../Core/Tasks/Src/can_msg_processor.c:291:6:motor_calc_odometry	8
